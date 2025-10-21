@@ -1,0 +1,91 @@
+{
+  "strings": [
+    {
+      "id": "e00f9ef51a95f6e854862eed28dc0f1a68f154d9f75ddd841ab00de6ede9209b",
+      "value": "racecar",
+      "properties": {
+        "length": 7,
+        "is_palindrome": true,
+        "unique_characters": 4,
+        "word_count": 1,
+        "sha256_hash": "e00f9ef51a95f6e854862eed28dc0f1a68f154d9f75ddd841ab00de6ede9209b",
+        "character_frequency_map": {
+          "r": 2,
+          "a": 2,
+          "c": 2,
+          "e": 1
+        }
+      },
+      "created_at": "2025-10-20T11:02:10.309Z"
+    },
+    {
+      "id": "23fb186594da9294a399e571c62956ef2f4e6862229e22450c5f5ff2918edce5",
+      "value": "Hello World! Javascript is fun!",
+      "properties": {
+        "length": 31,
+        "is_palindrome": false,
+        "unique_characters": 20,
+        "word_count": 5,
+        "sha256_hash": "23fb186594da9294a399e571c62956ef2f4e6862229e22450c5f5ff2918edce5",
+        "character_frequency_map": {
+          "H": 1,
+          "e": 1,
+          "l": 3,
+          "o": 2,
+          " ": 4,
+          "W": 1,
+          "r": 2,
+          "d": 1,
+          "!": 2,
+          "J": 1,
+          "a": 2,
+          "v": 1,
+          "s": 2,
+          "c": 1,
+          "i": 2,
+          "p": 1,
+          "t": 1,
+          "f": 1,
+          "u": 1,
+          "n": 1
+        }
+      },
+      "created_at": "2025-10-20T11:06:53.560Z"
+    },
+    {
+      "id": "15b09e6075ce86b97d6d04e2a0356789d888104e63b35e6e7b2e906e6cae6338",
+      "value": "HNG back end api project for stage 1",
+      "properties": {
+        "length": 36,
+        "is_palindrome": false,
+        "unique_characters": 21,
+        "word_count": 8,
+        "sha256_hash": "15b09e6075ce86b97d6d04e2a0356789d888104e63b35e6e7b2e906e6cae6338",
+        "character_frequency_map": {
+          "1": 1,
+          "H": 1,
+          "N": 1,
+          "G": 1,
+          " ": 7,
+          "b": 1,
+          "a": 3,
+          "c": 2,
+          "k": 1,
+          "e": 3,
+          "n": 1,
+          "d": 1,
+          "p": 2,
+          "i": 1,
+          "r": 2,
+          "o": 2,
+          "j": 1,
+          "t": 2,
+          "f": 1,
+          "s": 1,
+          "g": 1
+        }
+      },
+      "created_at": "2025-10-20T11:07:53.181Z"
+    }
+  ]
+}
